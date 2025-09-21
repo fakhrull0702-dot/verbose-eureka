@@ -1,0 +1,20 @@
+{
+  "Jalan Cheras": {
+    "Roadblock": "Ada",
+    "Polis": "Ada",
+    "JPJ": "Ada",
+    "Selamat": 35
+  },
+  "Tol Sentul": {
+    "Roadblock": "Tiada",
+    "Polis": "Ada",
+    "JPJ": "Kejar",
+    "Selamat": 70
+  },
+  "Bukit Jalil": {
+    "Roadblock": "Sembunyi",
+    "Polis": "Sembunyi",
+    "JPJ": "Ada",
+    "Selamat": 40
+  }
+}
